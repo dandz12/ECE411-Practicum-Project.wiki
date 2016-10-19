@@ -1,7 +1,7 @@
 Weekly Project Status Report #1
 ---
 Sent: Wednesday, October 19, 2011
----
+
 Last Week:
    - Team formation
    - Potential ideas for practicum project
