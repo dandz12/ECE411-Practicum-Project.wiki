@@ -2,5 +2,16 @@ Weekly Project Status Report #2
 --
 Sent: Friday, October 21, 2016
 
-This week:
-- 
+This Week:   
+   - List and buy all basic components needed
+   - Complete block diagram
+   - Start on schematic with main components ...
+   - Sample blinking LED test with microprocessor
+
+Next Week:
+   - Project requirement list
+   - Resistor network for interaction between microprocessor and keypad
+   - Continue on schematic
+   - Sample test for keypad and LCD screen
+
+--Thanh Le.
