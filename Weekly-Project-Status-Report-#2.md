@@ -5,7 +5,7 @@ Sent: Friday, October 21, 2016
 This Week:   
    - List and buy all basic components needed
    - Complete block diagram
-   - Start on schematic with main components ...
+   - Start on schematic with power source and microprocessor
    - Sample blinking LED test with microprocessor
 
 Next Week:
