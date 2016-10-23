@@ -1,6 +1,9 @@
 Weekly Project Status Report #1
 ---
-Sent: Wednesday, October 19, 2011
+Sent:    Wednesday, October 19, 2011
+To:      Team
+Cc:      Professor Mark Faust, Practicum Leader Andrew Greenberg
+Subject: Useless Lock Box Project
 
 Last Week:
    - Team formation
