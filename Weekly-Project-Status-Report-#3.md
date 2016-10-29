@@ -23,4 +23,4 @@ Next Week:
 Issues
    - Cannot debug with AVR dragon. 
 
---Ha Trn
+--Ha Tran
