@@ -12,13 +12,16 @@ This Week:
 * Began testing keypad and screen
 * Finalized our first revision of schematic
 * Assigned pins for each component
+
 Next Week:
 
 * Project schedule
 * Write code to interact with components
 * Revise schematic
 * Learn to debug using ISP
-Issues
+
+Issues:
 
 * Cannot debug with ISP
+
 --Daniel Diaz
