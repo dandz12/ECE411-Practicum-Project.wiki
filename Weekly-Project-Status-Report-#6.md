@@ -19,4 +19,5 @@ Next Week:
 
 Issue:
 * Servo is not strong enough to work with the current toggle switch. Sol: Try to find other types of switch/servo
+
 --Ha Tran
