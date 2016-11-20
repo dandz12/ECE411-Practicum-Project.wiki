@@ -12,9 +12,11 @@ This Week:
 * Start to assemble individual modules (keypad + LCD codes, solenoid + servo interactions)
 * Finish BOM and order parts
 * Draw first model of the lock box in Solidworks
+
 Next Week:
 * Use 3D printer at LID to build the lock box
 * Continue to assemble modules
+
 Issue:
 * Servo is not strong enough to work with the current toggle switch. Sol: Try to find other types of switch/servo
 --Ha Tran
