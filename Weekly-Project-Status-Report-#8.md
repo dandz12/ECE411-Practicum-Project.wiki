@@ -7,22 +7,20 @@ Cc: Professor Mark Faust, Practicum Leader Andrew Greenberg
 Subject: Useless Lock Box Project
 
 This Week:
--  Have completed shape box manufactured
--  Start to modify and attach things into the box 
+-  Fix the solenoid problem of current
+-  Completed test on the first soldered board
+-  Have completed shaped box manufactured
 -  Write completed Test plan
--  Assemble the whole system on breadboard
--  Start to assemble  test the whole system with soldered board
--  Test the code on the soldered board and the box
+-  Solder the last three boards
+-  Start to test the code on the new soldered boards and the box
 
 Next Week:
--  Completed code for the system
--  Completed test on the first soldered board
--  Solder two more boards and testing
--  Complete box manufacturing
+-  Continue testing on the boards together with the box
+-  Fixing the moving arm problem
+-  Gather costs from all member and calculate Total unit cost
+-  Prepare for final presentation
 
 Issues:
-- Solenoid does not have enough current to pull 
-   => Solution: Change into smaller solenoid with smaller current requirement
 - Servo with the moving arm is still not strong enough
    => Solution: Make the moving arm harder to push the switch
 
