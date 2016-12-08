@@ -8,7 +8,7 @@ Subject: Useless Lock Box Project
 
 This Week:
 * LCD code revised (updated with defined frequency)
-* Send final board layout to OSH Park (v6.0)
+* Send final board layout to OSH Park (v5.0)
 * Start to assemble individual modules (keypad + LCD codes, solenoid + servo interactions)
 * Finish BOM and order parts
 * Draw first model of the lock box in Solidworks
