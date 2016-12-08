@@ -8,16 +8,19 @@ Subject: Useless Lock Box Project
 
 This Week:
 -  Receive boards back from manufacturing
--  Start to solder the first board 
--  Continue to assemble individual modules (keypad + LCD codes, solenoid + servo interactions)
--  Start to assemble modules with soldered board
+-  Solder the first board 
+-  Start to assemble the system with the first soldered board
 -  Finish model of the lock box in Solidworks 
 -  Get new switches for servo moving arm
 
 Next Week:
--  Use laser cutter at LID to build the lock box
+-  Finish box prototype manufacturing
 -  Continue to assemble and testing modules
--  Buy hardware thing for box prototype building
 -  Write complete Test plan
+-  Solder the last three boards and testing all the boards
+
+Issues
+- Solenoid does not have enough current to pull 
+   => Solution: Change into smaller solenoid with smaller current requirement
 
 --Thanh Le
